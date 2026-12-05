@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 007 low-poly · anchor -->
+  <rect width="512" height="512" fill="#10141f"/>
+  <g stroke="#10141f" stroke-width="2" stroke-opacity="0.6">
+    <polygon points="256,256 256,48 400,90"    fill="#232b3d"/>
+    <polygon points="256,256 400,90 464,256"   fill="#5b7db8"/>
+    <polygon points="256,256 464,256 400,420"  fill="#2a3347"/>
+    <polygon points="256,256 400,420 256,464"  fill="#232b3d"/>
+    <polygon points="256,256 256,464 112,420"  fill="#2a3347"/>
+    <polygon points="256,256 112,420 48,256"   fill="#313c52"/>
+    <polygon points="256,256 48,256 112,90"    fill="#3a4760"/>
+    <polygon points="256,256 112,90 256,48"    fill="#313c52"/>
+  </g>
+  <!-- column silhouettes kept as flat facets inside the mesh -->
+  <rect x="212" y="150" width="60" height="230" fill="#b6c7e7" fill-opacity="0.9"/>
+  <rect x="120" y="220" width="52" height="160" fill="#4a5878"/>
+  <rect x="330" y="250" width="52" height="130" fill="#3a4760"/>
+  <!-- low-poly star: faceted diamond -->
+  <g>
+    <polygon points="392,96 410,140 392,140" fill="#dce6f7"/>
+    <polygon points="392,96 374,140 392,140" fill="#a9bcd9"/>
+    <polygon points="392,184 410,140 392,140" fill="#c6d4ee"/>
+    <polygon points="392,184 374,140 392,140" fill="#8fa9d8"/>
+  </g>
+</svg>

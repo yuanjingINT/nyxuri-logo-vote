@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 004 cyberpunk · anchor -->
+  <defs>
+    <pattern id="scan" width="4" height="8" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#000" fill-opacity="0.28"/>
+    </pattern>
+    <linearGradient id="neonbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0221"/>
+      <stop offset="1" stop-color="#12082e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="48" fill="url(#neonbg)"/>
+  <!-- neon columns: outline style, focused = magenta glow -->
+  <g fill="none" stroke-width="10">
+    <rect x="96"  y="180" width="80" height="200" rx="20" stroke="#05d9e8" stroke-opacity="0.75"/>
+    <rect x="336" y="240" width="80" height="140" rx="20" stroke="#05d9e8" stroke-opacity="0.45"/>
+    <!-- glitch: cyan ghost offset behind magenta focus column -->
+    <rect x="214" y="128" width="80" height="252" rx="20" stroke="#ff2a6d" stroke-opacity="0.35" transform="translate(-8,4)"/>
+    <rect x="222" y="120" width="80" height="252" rx="20" stroke="#ff2a6d"/>
+  </g>
+  <!-- neon star -->
+  <path d="M380,96 Q386,124 414,130 Q386,136 380,164 Q374,136 346,130 Q374,124 380,96 Z" fill="none" stroke="#d1f7ff" stroke-width="6"/>
+  <!-- scanlines -->
+  <rect width="512" height="512" rx="48" fill="url(#scan)"/>
+</svg>

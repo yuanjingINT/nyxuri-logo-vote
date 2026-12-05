@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 010 origami-papercut · anchor -->
+  <rect width="512" height="512" rx="80" fill="#151a28"/>
+  <!-- back paper layer, slightly rotated -->
+  <rect x="72" y="88" width="368" height="352" rx="48" fill="#232b3d" transform="rotate(-3 256 264)"/>
+  <!-- mid paper layer -->
+  <rect x="84" y="96" width="352" height="344" rx="44" fill="#2f3a52" transform="rotate(2 260 268)"/>
+  <!-- front paper -->
+  <rect x="96" y="104" width="328" height="328" rx="40" fill="#3a4760"/>
+  <!-- fold shadows on columns (semi-transparent black triangles = paper creases) -->
+  <g>
+    <rect x="140" y="200" width="64" height="180" rx="18" fill="#c3cede"/>
+    <polygon points="140,200 204,200 204,236 140,260" fill="#000" fill-opacity="0.14"/>
+    <rect x="224" y="152" width="64" height="228" rx="18" fill="#e8edf7"/>
+    <polygon points="224,152 288,152 288,196 224,224" fill="#000" fill-opacity="0.16"/>
+    <rect x="308" y="236" width="64" height="144" rx="18" fill="#aeb9d2"/>
+    <polygon points="308,236 372,236 372,268 308,292" fill="#000" fill-opacity="0.14"/>
+  </g>
+  <!-- folded-paper star: two-tone diamond fold -->
+  <polygon points="384,104 408,152 384,152" fill="#f2f6fd"/>
+  <polygon points="384,104 360,152 384,152" fill="#c6d4ee"/>
+  <polygon points="384,200 408,152 384,152" fill="#dce6f7"/>
+  <polygon points="384,200 360,152 384,152" fill="#a9bcd9"/>
+</svg>

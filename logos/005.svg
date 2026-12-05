@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 005 ink-wash (水墨) · anchor -->
+  <rect width="512" height="512" fill="#f5f0e6"/>
+  <!-- paper-toned background; ink strokes tapered via layered paths -->
+  <!-- enso-like broad stroke: three slate columns as brush strokes, mid one darkest -->
+  <path d="M150,140 C146,200 146,300 152,388 C153,398 177,398 178,388 C184,300 184,200 180,140 C179,130 151,130 150,140 Z" fill="#6b6b6b" fill-opacity="0.82"/>
+  <path d="M246,104 C241,190 241,310 248,392 C249,403 281,403 282,392 C289,310 289,190 284,104 C283,92 247,92 246,104 Z" fill="#1c1c1c"/>
+  <path d="M344,180 C340,240 340,320 346,390 C347,399 369,399 370,390 C376,320 376,240 372,180 C371,171 345,171 344,180 Z" fill="#1c1c1c" fill-opacity="0.55"/>
+  <!-- dry-brush flecks at stroke tails -->
+  <circle cx="165" cy="404" r="5" fill="#6b6b6b" fill-opacity="0.4"/>
+  <circle cx="264" cy="410" r="7" fill="#1c1c1c" fill-opacity="0.35"/>
+  <circle cx="284" cy="404" r="4" fill="#1c1c1c" fill-opacity="0.25"/>
+  <!-- star as ink flick (飞白) top-right -->
+  <path d="M392,104 Q397,126 418,131 Q397,136 392,158 Q387,136 366,131 Q387,126 392,104 Z" fill="#1c1c1c" fill-opacity="0.85"/>
+  <!-- red seal (印章): the only color, a rounded square plugin-block -->
+  <rect x="380" y="380" width="64" height="64" rx="12" fill="#c3272b"/>
+  <path d="M412,392 Q415,406 429,410 Q415,414 412,428 Q409,414 395,410 Q409,406 412,392 Z" fill="#f5f0e6"/>
+</svg>

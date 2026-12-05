@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nyxuri · Logo Vote</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>NYXURI <span class="thin">·</span> LOGO VOTE</h1>
+  <p class="sub">1000 个候选 · 投出你最喜欢的一票</p>
+  <div class="stats" id="stats"></div>
+  <nav class="tabs">
+    <button id="tab-vote" class="tab active" type="button">投票</button>
+    <button id="tab-result" class="tab" type="button">结果</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-vote">
+    <div class="grid" id="grid"></div>
+    <div class="pager" id="pager"></div>
+  </section>
+
+  <section id="view-result" hidden>
+    <div class="result-tools">
+      <button id="btn-export" class="btn" type="button">导出 JSON</button>
+      <button id="btn-clear" class="btn" type="button">清空本地记录</button>
+    </div>
+    <ol class="results" id="results"></ol>
+  </section>
+</main>
+
+<footer>
+  <p>投票数据仅保存在本机浏览器（localStorage），不会上传。</p>
+  <p class="dim">Nyxuri — night, order, plugins. · batch-1000 全部候选</p>
+</footer>
+
+<script src="manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

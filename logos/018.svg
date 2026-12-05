@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 018 glitch · anchor -->
+  <defs>
+    <clipPath id="gclip"><rect width="512" height="512" rx="56"/></clipPath>
+  </defs>
+  <g clip-path="url(#gclip)">
+    <rect width="512" height="512" fill="#0b0d14"/>
+    <!-- RGB-split copies of the column set -->
+    <g opacity="0.55">
+      <g transform="translate(-10,0)">
+        <rect x="116" y="196" width="76" height="196" rx="26" fill="#ff2a6d"/>
+        <rect x="218" y="140" width="76" height="252" rx="26" fill="#ff2a6d"/>
+        <rect x="320" y="232" width="76" height="160" rx="26" fill="#ff2a6d"/>
+      </g>
+      <g transform="translate(10,0)">
+        <rect x="116" y="196" width="76" height="196" rx="26" fill="#05d9e8"/>
+        <rect x="218" y="140" width="76" height="252" rx="26" fill="#05d9e8"/>
+        <rect x="320" y="232" width="76" height="160" rx="26" fill="#05d9e8"/>
+      </g>
+    </g>
+    <!-- main body -->
+    <rect x="116" y="196" width="76" height="196" rx="26" fill="#374761"/>
+    <rect x="218" y="140" width="76" height="252" rx="26" fill="#b6c7e7"/>
+    <rect x="320" y="232" width="76" height="160" rx="26" fill="#2f3a52"/>
+    <!-- horizontal slice displacements -->
+    <g>
+      <rect x="0" y="168" width="512" height="14" fill="#0b0d14"/>
+      <rect x="14" y="168" width="512" height="14" fill="#b6c7e7" fill-opacity="0.25"/>
+      <rect x="0" y="260" width="512" height="10" fill="#0b0d14"/>
+      <rect x="0" y="330" width="512" height="16" fill="#0b0d14"/>
+      <rect x="-18" y="330" width="512" height="16" fill="#ff2a6d" fill-opacity="0.3"/>
+      <rect x="0" y="402" width="512" height="8" fill="#0b0d14"/>
+    </g>
+    <!-- glitched star: split copies -->
+    <g transform="translate(-6,0)" opacity="0.7"><path d="M384,104 Q389,128 413,133 Q389,138 384,162 Q379,138 355,133 Q379,128 384,104 Z" fill="#ff2a6d"/></g>
+    <g transform="translate(6,0)" opacity="0.7"><path d="M384,104 Q389,128 413,133 Q389,138 384,162 Q379,138 355,133 Q379,128 384,104 Z" fill="#05d9e8"/></g>
+    <path d="M384,104 Q389,128 413,133 Q389,138 384,162 Q379,138 355,133 Q379,128 384,104 Z" fill="#dce6f7"/>
+  </g>
+</svg>

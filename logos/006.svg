@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 006 vaporwave · anchor -->
+  <defs>
+    <linearGradient id="vsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1b4e"/>
+      <stop offset="0.55" stop-color="#7a3b8f"/>
+      <stop offset="1" stop-color="#ff71ce"/>
+    </linearGradient>
+    <clipPath id="vclip"><rect width="512" height="512" rx="64"/></clipPath>
+  </defs>
+  <g clip-path="url(#vclip)">
+    <rect width="512" height="512" fill="url(#vsky)"/>
+    <!-- slit sun behind the skyline -->
+    <circle cx="256" cy="300" r="120" fill="#fffb96"/>
+    <g fill="#2a1b4e">
+      <rect x="120" y="316" width="272" height="10"/>
+      <rect x="120" y="336" width="272" height="14"/>
+      <rect x="120" y="360" width="272" height="18"/>
+      <rect x="120" y="388" width="272" height="24"/>
+    </g>
+    <!-- skyline columns (vaporwave buildings) -->
+    <rect x="96"  y="220" width="72" height="160" fill="#01cdfe"/>
+    <rect x="220" y="160" width="72" height="220" fill="#05ffa1"/>
+    <rect x="344" y="250" width="72" height="130" fill="#b967ff"/>
+    <!-- perspective grid floor -->
+    <g stroke="#01cdfe" stroke-opacity="0.8" stroke-width="3">
+      <line x1="0" y1="380" x2="512" y2="380"/>
+      <line x1="0" y1="412" x2="512" y2="412"/>
+      <line x1="0" y1="452" x2="512" y2="452"/>
+      <line x1="256" y1="380" x2="256" y2="512"/>
+      <line x1="256" y1="380" x2="96"  y2="512"/>
+      <line x1="256" y1="380" x2="-70" y2="512"/>
+      <line x1="256" y1="380" x2="416" y2="512"/>
+      <line x1="256" y1="380" x2="582" y2="512"/>
+    </g>
+    <!-- vaporwave star -->
+    <path d="M396,96 Q401,120 425,125 Q401,130 396,154 Q391,130 367,125 Q391,120 396,96 Z" fill="#fffb96"/>
+  </g>
+</svg>

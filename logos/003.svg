@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 003 pixel · anchor · 16x16 grid, 1px = 32 units -->
+  <rect width="512" height="512" rx="64" fill="#131315"/>
+  <g shape-rendering="crispEdges">
+    <!-- columns as pixel bars, bottom-aligned at row 12 (y=384) -->
+    <rect x="128" y="256" width="64" height="128" fill="#374761"/>
+    <rect x="224" y="192" width="64" height="192" fill="#b6c7e7"/>
+    <rect x="320" y="288" width="64" height="96" fill="#2f3a52"/>
+    <!-- pixel star: plus shape, 1 unit = 32 -->
+    <rect x="384" y="96" width="32" height="32" fill="#dce6f7"/>
+    <rect x="352" y="128" width="96" height="32" fill="#dce6f7"/>
+    <rect x="384" y="160" width="32" height="32" fill="#dce6f7"/>
+  </g>
+</svg>

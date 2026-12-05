@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 020 mosaic-blocks · anchor: every tile is a plugin; lit = enabled -->
+  <rect width="512" height="512" rx="64" fill="#131722"/>
+  <g>
+    <!-- unlit tiles: 8x8 grid, tile=48 gap=8 (pitch 56), subtle variance by seed -->
+    <g fill="#1b2130">
+      <rect x="36" y="36" width="48" height="48" rx="10"/><rect x="148" y="36" width="48" height="48" rx="10"/><rect x="260" y="36" width="48" height="48" rx="10"/><rect x="428" y="36" width="48" height="48" rx="10"/>
+      <rect x="36" y="92" width="48" height="48" rx="10"/><rect x="148" y="92" width="48" height="48" rx="10"/><rect x="260" y="92" width="48" height="48" rx="10"/>
+      <rect x="36" y="148" width="48" height="48" rx="10"/><rect x="428" y="148" width="48" height="48" rx="10"/>
+      <rect x="36" y="204" width="48" height="48" rx="10"/><rect x="428" y="204" width="48" height="48" rx="10"/>
+      <rect x="36" y="260" width="48" height="48" rx="10"/><rect x="148" y="260" width="48" height="48" rx="10"/><rect x="428" y="260" width="48" height="48" rx="10"/>
+      <rect x="148" y="316" width="48" height="48" rx="10"/><rect x="428" y="316" width="48" height="48" rx="10"/>
+      <rect x="36" y="372" width="48" height="48" rx="10"/><rect x="148" y="372" width="48" height="48" rx="10"/><rect x="260" y="372" width="48" height="48" rx="10"/><rect x="428" y="372" width="48" height="48" rx="10"/>
+      <rect x="36" y="428" width="48" height="48" rx="10"/><rect x="260" y="428" width="48" height="48" rx="10"/>
+    </g>
+    <!-- lit band 1 (col 0, rows 4-7): slate -->
+    <g fill="#3a4760">
+      <rect x="92" y="204" width="48" height="48" rx="10"/>
+      <rect x="92" y="260" width="48" height="48" rx="10"/>
+      <rect x="92" y="316" width="48" height="48" rx="10"/>
+      <rect x="92" y="372" width="48" height="48" rx="10"/>
+      <rect x="92" y="428" width="48" height="48" rx="10"/>
+    </g>
+    <!-- lit band 2 (cols 3-4, rows 1-7): focus moonlight -->
+    <g fill="#b6c7e7">
+      <rect x="204" y="92" width="48" height="48" rx="10"/><rect x="260" y="92" width="48" height="48" rx="10"/>
+      <rect x="204" y="148" width="48" height="48" rx="10"/><rect x="260" y="148" width="48" height="48" rx="10"/>
+      <rect x="204" y="204" width="48" height="48" rx="10"/><rect x="260" y="204" width="48" height="48" rx="10"/>
+      <rect x="204" y="260" width="48" height="48" rx="10"/><rect x="260" y="260" width="48" height="48" rx="10"/>
+      <rect x="204" y="316" width="48" height="48" rx="10"/><rect x="260" y="316" width="48" height="48" rx="10"/>
+      <rect x="204" y="372" width="48" height="48" rx="10"/><rect x="260" y="372" width="48" height="48" rx="10"/>
+      <rect x="204" y="428" width="48" height="48" rx="10"/><rect x="260" y="428" width="48" height="48" rx="10"/>
+    </g>
+    <!-- lit band 3 (col 6, rows 3-7): dim slate -->
+    <g fill="#2f3a52">
+      <rect x="372" y="148" width="48" height="48" rx="10"/>
+      <rect x="372" y="204" width="48" height="48" rx="10"/>
+      <rect x="372" y="260" width="48" height="48" rx="10"/>
+      <rect x="372" y="316" width="48" height="48" rx="10"/>
+      <rect x="372" y="372" width="48" height="48" rx="10"/>
+      <rect x="372" y="428" width="48" height="48" rx="10"/>
+    </g>
+  </g>
+  <!-- star tile: the one "special plugin" -->
+  <path d="M396,52 Q401,74 423,79 Q401,84 396,106 Q391,84 369,79 Q391,74 396,52 Z" fill="#ffd166"/>
+</svg>

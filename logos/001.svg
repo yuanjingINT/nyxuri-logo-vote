@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 001 geometric-minimal · anchor -->
+  <rect width="512" height="512" fill="#10141f"/>
+  <!-- Niri tiling columns, bottom-aligned, extreme reduction: 3 bars + 1 star -->
+  <rect x="116" y="196" width="72" height="176" rx="24" fill="#3a4760"/>
+  <rect x="220" y="140" width="72" height="232" rx="24" fill="#b6c7e7"/>
+  <rect x="324" y="228" width="72" height="144" rx="24" fill="#2f3a52"/>
+  <!-- four-point sparkle -->
+  <path d="M392,92 Q397,115 420,120 Q397,125 392,148 Q387,125 364,120 Q387,115 392,92 Z" fill="#dce6f7"/>
+</svg>

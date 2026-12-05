@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 017 zen-garden · anchor -->
+  <rect width="512" height="512" rx="48" fill="#e8dcc0"/>
+  <!-- raked sand: concentric rings around the three stones -->
+  <g fill="none" stroke="#d2c3a0" stroke-width="6">
+    <circle cx="150" cy="300" r="70"/>
+    <circle cx="150" cy="300" r="96"/>
+    <circle cx="150" cy="300" r="122"/>
+    <circle cx="256" cy="280" r="90"/>
+    <circle cx="256" cy="280" r="116"/>
+    <circle cx="256" cy="280" r="142"/>
+    <circle cx="362" cy="310" r="64"/>
+    <circle cx="362" cy="310" r="90"/>
+  </g>
+  <!-- long rake lines across the field -->
+  <g stroke="#d2c3a0" stroke-width="6" stroke-opacity="0.7">
+    <path d="M32,80 Q256,60 480,80"/>
+    <path d="M32,116 Q256,96 480,116"/>
+    <path d="M32,452 Q256,436 480,452"/>
+    <path d="M32,484 Q256,470 480,484"/>
+  </g>
+  <!-- stones = the tiling columns, as rounded upright stones -->
+  <rect x="118" y="238" width="64" height="124" rx="30" fill="#5a5a5a"/>
+  <rect x="126" y="246" width="20" height="48" rx="10" fill="#7a7a7a" fill-opacity="0.7"/>
+  <rect x="222" y="184" width="68" height="192" rx="32" fill="#454545"/>
+  <rect x="231" y="193" width="21" height="64" rx="10" fill="#6e6e6e" fill-opacity="0.7"/>
+  <rect x="330" y="252" width="62" height="116" rx="29" fill="#6b6b6b"/>
+  <rect x="337" y="260" width="19" height="44" rx="9" fill="#8a8a8a" fill-opacity="0.7"/>
+  <!-- moss accent on the focus stone -->
+  <path d="M222,340 q34,18 68,0 l0,36 q-34,14 -68,0 Z" fill="#7a8b6f" fill-opacity="0.85"/>
+</svg>

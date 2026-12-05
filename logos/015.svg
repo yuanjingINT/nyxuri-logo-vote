@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 015 art-deco · anchor -->
+  <rect width="512" height="512" rx="40" fill="#0d0d10"/>
+  <!-- fan rays -->
+  <g stroke="#d4af37" stroke-opacity="0.35" stroke-width="3">
+    <line x1="256" y1="416" x2="96"  y2="120"/>
+    <line x1="256" y1="416" x2="176" y2="96"/>
+    <line x1="256" y1="416" x2="256" y2="80"/>
+    <line x1="256" y1="416" x2="336" y2="96"/>
+    <line x1="256" y1="416" x2="416" y2="120"/>
+  </g>
+  <!-- stepped ziggurat arch: the Arch Linux homage, deco-fied -->
+  <g fill="#d4af37">
+    <rect x="136" y="368" width="240" height="24"/>
+    <rect x="160" y="336" width="192" height="24"/>
+    <rect x="184" y="304" width="144" height="24"/>
+    <rect x="208" y="272" width="96"  height="24"/>
+    <rect x="232" y="240" width="48"  height="24"/>
+  </g>
+  <!-- deco skyscraper columns with stepped crowns -->
+  <g>
+    <rect x="112" y="200" width="56" height="216" fill="#1a1a22" stroke="#d4af37" stroke-width="3"/>
+    <rect x="128" y="168" width="24" height="32" fill="#d4af37"/>
+    <rect x="228" y="120" width="56" height="296" fill="#d4af37"/>
+    <rect x="244" y="88"  width="24" height="32" fill="#d4af37"/>
+    <rect x="344" y="248" width="56" height="168" fill="#1a1a22" stroke="#d4af37" stroke-width="3"/>
+    <rect x="360" y="216" width="24" height="32" fill="#d4af37"/>
+  </g>
+  <!-- vertical fluting on the focus tower -->
+  <g stroke="#0d0d10" stroke-width="4" stroke-opacity="0.5">
+    <line x1="242" y1="136" x2="242" y2="416"/>
+    <line x1="256" y1="128" x2="256" y2="416"/>
+    <line x1="270" y1="136" x2="270" y2="416"/>
+  </g>
+  <!-- deco starburst -->
+  <g fill="#f0d87a">
+    <path d="M392,84 Q396,104 416,108 Q396,112 392,132 Q388,112 368,108 Q388,104 392,84 Z"/>
+    <rect x="388" y="60" width="8" height="16"/>
+    <rect x="388" y="140" width="8" height="16"/>
+    <rect x="344" y="104" width="16" height="8"/>
+    <rect x="424" y="104" width="16" height="8"/>
+  </g>
+</svg>
